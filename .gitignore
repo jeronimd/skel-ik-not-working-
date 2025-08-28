@@ -1,0 +1,8 @@
+data/*
+poser/models/*
+__pycache__
+.vscode
+.vs
+*.ckpt
+libs/*
+training_output.log
